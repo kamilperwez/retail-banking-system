@@ -23,7 +23,9 @@ Creating a customer also inserts an `AppUser` with role `CUSTOMER` when that use
 
 ## Frontend (`banking-frontend`)
 
-Next.js App Router. Pages are client components because every screen is a form or a live reading of the API.
+Next.js App Router. The login page at `/login` is the public entry. Signing in with `admin` / `admin` stores a browser session and opens the console. That check is not sent to Spring Boot. Console pages redirect back to `/login` when the session is missing.
+
+Pages inside the console are client components because every screen is a form or a live reading of the API.
 
 `next.config.mjs` rewrites `/backend/:path*` to `${BACKEND_URL}/:path*` (default `http://localhost:8089`). That keeps the browser on one origin. The API controllers are unchanged and do not send CORS headers.
 

@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { api } from "../lib/api";
-import { day, inr, when } from "../lib/format";
-import { useCustomer } from "../components/Providers";
-import { Alert, Button, Card, Field } from "../components/ui";
+import { api } from "../../lib/api";
+import { day, inr, when } from "../../lib/format";
+import { useCustomer } from "../../components/Providers";
+import { Alert, Button, Card, Field } from "../../components/ui";
 
 const SAMPLES = ["CUSTOMER101", "CUSTOMER102"];
 

@@ -29,15 +29,16 @@ Override the target with `BACKEND_URL` and restart `next dev`. The value is read
 
 | Route | What you can do |
 | --- | --- |
+| `/login` | Sign in with `admin` / `admin`. Architecture and Features are separate tabs on that page |
 | `/` | Load a customer and see balances plus recent transactions |
 | `/customers` | Create, create with a first account, update, delete |
 | `/accounts` | List, open, and delete all accounts for the active customer |
 | `/payments` | Deposit, withdraw, transfer |
 | `/statements` | Statement between two dates |
 
-The active customer id is kept in `localStorage` (`rbs.activeCustomerId`) and defaults to `CUSTOMER101`.
+Sign-in is stored in `sessionStorage` (`rbs.desk`). It is a desk gate, not an API login. Closing the tab clears it. The active customer id is kept in `localStorage` (`rbs.activeCustomerId`) and defaults to `CUSTOMER101`.
 
-There is no login call to make. The API identifies customers by id and strips `password` from the lookup response.
+The mark is the Lucide landmark icon (`public/landmark.svg`). The API still identifies customers by id and strips `password` from the lookup response.
 
 ## Notes tied to the current API
 

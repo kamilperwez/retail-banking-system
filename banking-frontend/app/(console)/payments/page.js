@@ -1,11 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { api, balanceRuleMessage } from "../../lib/api";
-import { inr } from "../../lib/format";
-import { useAccounts } from "../../lib/useAccounts";
-import { useCustomer } from "../../components/Providers";
-import { Alert, Button, Card, Field } from "../../components/ui";
+import { api, balanceRuleMessage } from "../../../lib/api";
+import { inr } from "../../../lib/format";
+import { useAccounts } from "../../../lib/useAccounts";
+import { useCustomer } from "../../../components/Providers";
+import { Alert, Button, Card, Field } from "../../../components/ui";
 
 export default function PaymentsPage() {
   const { customerId } = useCustomer();

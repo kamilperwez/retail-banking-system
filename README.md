@@ -70,7 +70,7 @@ Loaded from `banking/src/main/resources/data.sql` on every startup.
 | `CUSTOMER101` | Kamil | `cust` | Bangalore | `1000000001` | Savings | 80,000 |
 | `CUSTOMER102` | Tabish | `cust` | Delhi | `1000000002` | Current | 2,000 |
 
-There is no login endpoint. The console looks a customer up by id. `GET /customer/getCustomerDetails/{id}` returns the profile with `password` set to null, so the UI never displays it.
+The desk sign-in is `admin` / `admin`. That check lives in the browser and is not a banking API. After sign-in, the console looks a customer up by id. `GET /customer/getCustomerDetails/{id}` returns the profile with `password` set to null, so the UI never displays it.
 
 An employee row exists only as seed data (`EMPLOYEE101` / `employee`). Nothing in the API checks that role.
 

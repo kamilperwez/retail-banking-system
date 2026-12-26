@@ -1,11 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { api } from "../../lib/api";
-import { daysAgoInput, inr, todayInput, when } from "../../lib/format";
-import { useAccounts } from "../../lib/useAccounts";
-import { useCustomer } from "../../components/Providers";
-import { Alert, Button, Card, Field } from "../../components/ui";
+import { api } from "../../../lib/api";
+import { daysAgoInput, inr, todayInput, when } from "../../../lib/format";
+import { useAccounts } from "../../../lib/useAccounts";
+import { useCustomer } from "../../../components/Providers";
+import { Alert, Button, Card, Field } from "../../../components/ui";
 
 export default function StatementsPage() {
   const { customerId } = useCustomer();
